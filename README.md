@@ -9,19 +9,24 @@
 
 ---
 
-## 🚀 What I'm Building
+## 🚀 Open Core Ecosystem
 
-**[GodLocal](https://godlocal.ai)** — an autonomous AI platform with 5 live products:
+| Repo | Description | Access |
+|------|-------------|--------|
+| **[⚡ godlocal](https://github.com/GodLocal2026/godlocal)** | Core platform — inference engine, agent framework, base UI | 🟢 Public (MIT) |
+| **[🔒 godlocal-site](https://github.com/GodLocal2026/godlocal-site)** | Pro — WOLF terminal, advanced agents, enterprise tools | 🟡 Private |
+
+## 🏗️ Products
 
 | Product | Description | Status |
 |---------|-------------|--------|
-| **Oasis** | Multi-agent AI workspace | ✅ Live |
-| **WOLF** | DeFi crypto terminal | ✅ Live |
+| **[Oasis](https://godlocal.ai/oasis)** | Multi-agent AI workspace | ✅ Live |
+| **[WOLF](https://godlocal.ai/static/pwa/smertch.html)** | DeFi crypto terminal (Solana + Jupiter) | ✅ Live |
 | **Voice** | Jarvis-style voice assistant PWA | ✅ Live |
 | **NEBUDDA** | AI-native social network | 🔜 Soon |
 | **Flipper** | Reality game | 🔜 Soon |
 
-## 🏗️ Tech Stack
+## 💻 Tech Stack
 
 ```
 Frontend:  Next.js 14 · Tailwind CSS · Framer Motion
@@ -42,6 +47,7 @@ Infra:     Vercel · Cloudflare · Docker
 ## 🔗 Links
 
 - 🌐 **Website:** [godlocal.ai](https://godlocal.ai)
+- ⚡ **Open Source:** [godlocal](https://github.com/GodLocal2026/godlocal)
 - 🤖 **Oasis:** [godlocal.ai/oasis](https://godlocal.ai/oasis)
 - 🐺 **WOLF:** [godlocal.ai/static/pwa/smertch.html](https://godlocal.ai/static/pwa/smertch.html)
 
